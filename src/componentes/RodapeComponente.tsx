@@ -9,7 +9,7 @@ export function RodapeComponente() {
           <MarcaComponente className="size-10" />
           <span className="text-xl font-bold">{NOME_PROJETO}</span>
         </div>
-        <p className="text-lg">Projeto em construção, feito com os povos indígenas.</p>
+        <p className="text-lg">Projeto em construção.</p>
       </div>
     </footer>
   )

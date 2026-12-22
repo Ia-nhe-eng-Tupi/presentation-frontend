@@ -10,14 +10,11 @@ export interface Palavra {
   tupi?: string
 }
 
-export interface PilarProjeto {
-  titulo: string
-  descricao: string
-}
-
 export interface Colaborador {
   nome: string
   papel: string
   /** Caminho da imagem em `public/`. Sem ela, aparece uma silhueta. */
   foto?: string
+  /** Ponto da foto mantido visível no recorte (valor de `object-position`). */
+  enquadramento?: string
 }

@@ -15,7 +15,7 @@ export function HeroComponente() {
           <span className="block whitespace-nowrap">Ia-nhe'eng</span> <span className="block">Tupi</span>
         </h1>
         <p className="mt-8 max-w-lg text-2xl leading-snug text-pretty md:mt-10 md:max-w-md lg:max-w-lg">
-          Uma plataforma para aprender Tupi, construída junto com os povos indígenas.
+          Uma plataforma para aprender Tupi, um módulo de cada vez.
         </p>
         <a
           href="#projeto"

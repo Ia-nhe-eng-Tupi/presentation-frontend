@@ -8,11 +8,12 @@
 | `eslint.config.js` | Regras do ESLint |
 | `tsconfig*.json` | TypeScript; usa referências, então a checagem é `npx tsc -b` |
 | `public/icone.svg` | Ícone provisório da aba do navegador |
+| `public/images/` | Fotos dos colaboradores |
 | `src/main.tsx` | Monta o React na página |
 | `src/App.tsx` | Ordem das seções da página |
 | `src/index.css` | Tailwind, fonte e tokens do tema (`fundo`, `texto`, `detalhe`) |
 | `src/componentes/` | Componentes da página (ver `COMPONENTS.md`) |
-| `src/conteudo/conteudo.ts` | Textos e listas: partes do nome, pilares, palavras e colaboradores |
+| `src/conteudo/conteudo.ts` | Textos e listas: partes do nome, palavras e colaboradores |
 | `src/interface/Conteudo.ts` | Tipos do conteúdo |
 | `src/testes/` | Testes e configuração do Vitest |
 
@@ -20,7 +21,7 @@
 Tudo fica em `src/conteudo/conteudo.ts`. Use somente conteúdo validado pelos colaboradores.
 - **Significado do nome:** preencha `significado` em `partesNome`.
 - **Palavras:** preencha `tupi` em `primeirasPalavras`.
-- **Fotos:** coloque a imagem em `public/` e preencha `foto` em `colaboradores` (ex.: `/clara.jpg`). A proporção exibida é 4:5.
+- **Fotos:** coloque a imagem em `public/images/` e preencha `foto` em `colaboradores` (ex.: `/images/clara.jpg`). A foto é recortada para caber no card; use `enquadramento` para escolher o ponto que fica visível.
 
 Enquanto o campo estiver vazio, a página mostra um marcador `[PENDENTE: ...]` ou uma silhueta.
 

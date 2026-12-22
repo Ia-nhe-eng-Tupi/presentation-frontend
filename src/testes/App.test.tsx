@@ -43,4 +43,13 @@ describe('App', () => {
     expect(secao.getByText('Peterson William')).toBeTruthy()
     expect(secao.getByText('Desenvolvedor')).toBeTruthy()
   })
+
+  it('cita os povos indígenas somente na seção da ideia do projeto', () => {
+    const { container } = render(<App />)
+    const total = container.textContent?.match(/povos indígenas/gi)?.length
+    const naSecao = container.querySelector('#projeto')?.textContent?.match(/povos indígenas/gi)?.length
+
+    expect(total).toBe(1)
+    expect(naSecao).toBe(1)
+  })
 })
