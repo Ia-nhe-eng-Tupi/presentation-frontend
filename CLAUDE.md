@@ -21,7 +21,7 @@ Three separate Git repositories (GitHub organization `Ia-nhe-eng-Tupi`), cloned 
 
 The parent folder is not a repository itself: run git and npm commands inside the repository you are changing. A change that spans repositories needs one branch and one PR in each.
 
-This file is the same in the three repositories (and in the parent folder). When changing it, apply the same change to every copy.
+This file is the same in the three repositories (and in the parent folder), except for the "Visual identity" section, which exists only in `presentation-frontend`. When changing anything else, apply the same change to every copy.
 
 Each repository has a `/docs` directory describing its structure, routes, components and schema. Read it before working in that repository.
 
@@ -33,6 +33,17 @@ Each repository has a `/docs` directory describing its structure, routes, compon
 - Do not "fix" the spelling of existing Tupi content; point out the doubt and ask.
 - The same applies to cultural content: do not make up facts about peoples, stories or traditions, and do not add graphic patterns (grafismos), photos, audio or names of people without confirmation that their use was authorized.
 - Tupi characters must survive the whole path (database, API, UI): use UTF-8, never strip accents, tildes or apostrophes from stored content, and check that the chosen font renders them.
+
+## Visual identity (`presentation-frontend` only)
+Use this palette, defined as Tailwind theme tokens:
+
+| Color | Use for |
+|---|---|
+| `#f1e4d4` | backgrounds |
+| `#a06c3a` | main text and headings |
+| `#6c0300` | details and elements |
+
+Ask before adding colors outside this palette.
 
 ## Commands
 - Install: `npm install` (inside each repository)
