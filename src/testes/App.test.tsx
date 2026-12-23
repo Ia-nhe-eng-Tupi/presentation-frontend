@@ -20,6 +20,14 @@ describe('App', () => {
     ])
   })
 
+  it('explica a origem do nome sem marcadores pendentes', () => {
+    render(<App />)
+    const secao = screen.getByRole('region', { name: 'De onde vem o nome' })
+
+    expect(secao.textContent).toContain('nós falamos Tupi')
+    expect(secao.textContent).not.toContain('PENDENTE')
+  })
+
   it('mostra somente o nome do projeto no cabeçalho', () => {
     render(<App />)
 

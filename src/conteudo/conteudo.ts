@@ -2,7 +2,17 @@ import type { Colaborador, ParteNome } from '../interface/Conteudo'
 
 export const NOME_PROJETO = "Ia-nhe'eng Tupi"
 
-export const partesNome: ParteNome[] = [{ termo: "Ia-nhe'eng" }, { termo: 'Tupi' }]
+export const partesNome: ParteNome[] = [
+  {
+    termo: "Ia-nhe'eng",
+    significado:
+      '"Nós falamos", com um "nós" que inclui quem está ouvindo. Junta îa- (nós) e nhe\'eng (falar).',
+  },
+  {
+    termo: 'Tupi',
+    significado: 'A língua. O nome inteiro pode ser lido como "nós falamos Tupi".',
+  },
+]
 
 export const colaboradores: Colaborador[] = [
   {
