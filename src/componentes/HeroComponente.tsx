@@ -6,7 +6,7 @@ export function HeroComponente() {
       aria-labelledby="hero-titulo"
       className="relative overflow-hidden pb-[62vw] md:pb-0"
     >
-      <OndasVozComponente className="absolute right-0 bottom-0 w-[58vw] md:w-[38vw] md:max-w-[36rem]" />
+      <OndasVozComponente className="absolute mask-b-from-45% mask-b-to-95% right-0 bottom-0 w-[58vw] md:w-[38vw] md:max-w-[36rem]" />
       <div className="relative mx-auto flex max-w-7xl flex-col justify-center px-5 pt-10 sm:px-8 md:min-h-[calc(100svh-5rem)] md:py-12">
         <h1
           id="hero-titulo"

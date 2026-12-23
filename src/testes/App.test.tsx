@@ -20,6 +20,14 @@ describe('App', () => {
     ])
   })
 
+  it('explica a origem do nome sem marcadores pendentes', () => {
+    render(<App />)
+    const secao = screen.getByRole('region', { name: 'De onde vem o nome' })
+
+    expect(secao.textContent).toContain('nós falamos Tupi')
+    expect(secao.textContent).not.toContain('PENDENTE')
+  })
+
   it('mostra somente o nome do projeto no cabeçalho', () => {
     render(<App />)
 
@@ -42,6 +50,8 @@ describe('App', () => {
     expect(secao.getByText('Indígena Potiguara e idealizadora do projeto')).toBeTruthy()
     expect(secao.getByText('Peterson William')).toBeTruthy()
     expect(secao.getByText('Desenvolvedor')).toBeTruthy()
+    expect(secao.getByText('Maiza')).toBeTruthy()
+    expect(secao.getByText('Desenvolvedora')).toBeTruthy()
   })
 
   it('cita os povos indígenas somente na seção da ideia do projeto', () => {

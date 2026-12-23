@@ -1,13 +1,19 @@
-export interface ParteNome {
-  termo: string
-  /** Ausente enquanto os colaboradores não validarem o significado. */
-  significado?: string
-}
-
 export interface Palavra {
   portugues: string
-  /** Ausente enquanto os colaboradores não validarem o termo. */
-  tupi?: string
+  tupi: string
+  /** Ligação com palavras ou nomes do dia a dia; ausente quando não há uma boa. */
+  curiosidade?: string
+  /** Endereço consultado, para a validação dos colaboradores. */
+  fonte: string
+}
+
+export interface FraseLacuna {
+  antes: string
+  depois: string
+  /** Valor de `portugues` da palavra que completa a frase. */
+  resposta: string
+  /** Valores de `portugues` das palavras oferecidas, incluindo a resposta. */
+  opcoes: string[]
 }
 
 export interface Colaborador {
