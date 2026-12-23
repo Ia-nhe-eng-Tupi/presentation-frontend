@@ -17,7 +17,6 @@ export const palavrasDemonstracao: Palavra[] = [
   {
     portugues: 'sol',
     tupi: 'kûarasy',
-    curiosidade: 'Tem ligação com o nome Guaraci.',
     fonte: 'https://pt.wikipedia.org/wiki/Guaraci',
   },
   {
@@ -35,7 +34,6 @@ export const palavrasDemonstracao: Palavra[] = [
   {
     portugues: 'peixe',
     tupi: 'pirá',
-    curiosidade: '"Piracema" junta pirá (peixe) e sema (saída): saída de peixe.',
     fonte: 'https://pt.wikipedia.org/wiki/Piracema',
   },
   {
@@ -47,7 +45,6 @@ export const palavrasDemonstracao: Palavra[] = [
   {
     portugues: 'pedra',
     tupi: 'itá',
-    curiosidade: '"Itaúna" junta itá (pedra) e una (preta): pedra preta.',
     fonte: 'https://pt.wikipedia.org/wiki/Itaúna',
   },
   {

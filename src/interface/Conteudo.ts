@@ -7,7 +7,8 @@ export interface ParteNome {
 export interface Palavra {
   portugues: string
   tupi: string
-  curiosidade: string
+  /** Ligação com palavras ou nomes do dia a dia; ausente quando não há uma boa. */
+  curiosidade?: string
   /** Endereço consultado, para a validação dos colaboradores. */
   fonte: string
 }

@@ -11,7 +11,7 @@
 | `RodapeComponente` | Encerramento da página | — |
 | `SecaoComponente` | Largura, espaçamento e título comuns às seções | `id`, `titulo`, `children` |
 | `AtividadeModalComponente` | Janela da atividade: lista de palavras, exercícios e encerramento | `aoFechar` |
-| `ListaPalavrasComponente` | Palavras em Tupi com ícone, tradução e curiosidade | `aoAvancar` |
+| `ListaPalavrasComponente` | Palavras em Tupi com ícone, tradução e, quando houver, curiosidade | `aoAvancar` |
 | `IconePalavraComponente` | Desenho que representa cada palavra da atividade | `palavra`, `className` |
 | `ExercicioLacunaComponente` | Frase com lacuna; mostra acerto (verde) ou erro (vermelho) assim que a palavra é solta | `frase`, `rotuloAvancar`, `aoAvancar` |
 | `PalavraArrastavelComponente` | Opção que pode ser arrastada até a lacuna ou tocada | `texto`, `selecionada`, `acertou`, `aoEscolher`, `aoSoltar` |

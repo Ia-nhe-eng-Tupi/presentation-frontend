@@ -21,7 +21,7 @@ export function ListaPalavrasComponente({ aoAvancar }: ListaPalavrasProps) {
                 <p className="text-lg leading-tight">{portugues}</p>
               </div>
             </div>
-            <p className="mt-3 text-sm leading-snug">{curiosidade}</p>
+            {curiosidade && <p className="mt-3 text-sm leading-snug">{curiosidade}</p>}
           </li>
         ))}
       </ul>
