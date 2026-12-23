@@ -17,4 +17,10 @@ export const colaboradores: Colaborador[] = [
     foto: '/images/peterson.jpeg',
     enquadramento: '50% 40%',
   },
+  {
+    nome: 'Maiza',
+    papel: 'Desenvolvedora',
+    foto: '/images/maiza.jpeg',
+    enquadramento: '60% 50%',
+  },
 ]

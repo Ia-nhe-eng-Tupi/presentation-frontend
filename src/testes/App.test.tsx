@@ -42,6 +42,8 @@ describe('App', () => {
     expect(secao.getByText('Indígena Potiguara e idealizadora do projeto')).toBeTruthy()
     expect(secao.getByText('Peterson William')).toBeTruthy()
     expect(secao.getByText('Desenvolvedor')).toBeTruthy()
+    expect(secao.getByText('Maiza')).toBeTruthy()
+    expect(secao.getByText('Desenvolvedora')).toBeTruthy()
   })
 
   it('cita os povos indígenas somente na seção da ideia do projeto', () => {
