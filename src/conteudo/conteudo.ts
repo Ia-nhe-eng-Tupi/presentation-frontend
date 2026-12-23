@@ -1,15 +1,8 @@
-import type { Colaborador, Palavra, ParteNome } from '../interface/Conteudo'
+import type { Colaborador, ParteNome } from '../interface/Conteudo'
 
 export const NOME_PROJETO = "Ia-nhe'eng Tupi"
 
 export const partesNome: ParteNome[] = [{ termo: "Ia-nhe'eng" }, { termo: 'Tupi' }]
-
-export const primeirasPalavras: Palavra[] = [
-  { portugues: 'água' },
-  { portugues: 'sol' },
-  { portugues: 'lua' },
-  { portugues: 'casa' },
-]
 
 export const colaboradores: Colaborador[] = [
   {

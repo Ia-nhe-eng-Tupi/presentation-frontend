@@ -18,6 +18,10 @@
     color: var(--color-texto);
   }
 
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
   :focus-visible {
     outline: 3px solid var(--color-detalhe);
     outline-offset: 4px;

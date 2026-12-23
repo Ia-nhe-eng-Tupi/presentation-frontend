@@ -6,8 +6,20 @@ export interface ParteNome {
 
 export interface Palavra {
   portugues: string
-  /** Ausente enquanto os colaboradores não validarem o termo. */
-  tupi?: string
+  tupi: string
+  /** Onde o termo aparece em palavras ou nomes usados hoje, se a fonte registrar. */
+  origem?: string
+  /** Endereço consultado, para a validação dos colaboradores. */
+  fonte: string
+}
+
+export interface FraseLacuna {
+  antes: string
+  depois: string
+  /** Valor de `portugues` da palavra que completa a frase. */
+  resposta: string
+  /** Valores de `portugues` das palavras oferecidas, incluindo a resposta. */
+  opcoes: string[]
 }
 
 export interface Colaborador {
