@@ -13,7 +13,7 @@ export function ListaPalavrasComponente({ aoAvancar }: ListaPalavrasProps) {
       </p>
       <ul className="mt-5 grid gap-3 sm:grid-cols-2">
         {palavrasDemonstracao.map(({ portugues, tupi, curiosidade }) => (
-          <li key={portugues} className="border-detalhe/25 rounded-2xl border-2 p-4">
+          <li key={portugues} className="border-detalhe/25 flex flex-col justify-center rounded-2xl border-2 p-4">
             <div className="flex items-center gap-3">
               <IconePalavraComponente palavra={portugues} className="size-11 shrink-0" />
               <div>
