@@ -1,9 +1,3 @@
-export interface ParteNome {
-  termo: string
-  /** Ausente enquanto os colaboradores não validarem o significado. */
-  significado?: string
-}
-
 export interface Palavra {
   portugues: string
   tupi: string
