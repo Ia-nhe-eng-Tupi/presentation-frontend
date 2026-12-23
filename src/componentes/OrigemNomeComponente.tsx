@@ -10,12 +10,12 @@ export function OrigemNomeComponente() {
         </h3>
         <div className="mt-6 max-w-3xl space-y-4 text-2xl leading-relaxed text-pretty">
           <p>
-            O nome reúne três termos. <strong className="text-detalhe">Ia</strong> (îa-, na grafia do
-            Tupi Antigo) é um "nós" que inclui quem está ouvindo.{' '}
-            <strong className="text-detalhe">Nhe'eng</strong> é o verbo "falar".{' '}
-            <strong className="text-detalhe">Tupi</strong> é a língua que o projeto ensina.
+            O nome reúne três termos. <strong className="text-detalhe">Ia</strong> significa "todos
+            nós": um "nós" que também inclui quem está ouvindo.{' '}
+            <strong className="text-detalhe">Nhe'eng</strong> é o verbo "falar". E{' '}
+            <strong className="text-detalhe">Tupi</strong> é a língua que nos reúne.
           </p>
-          <p>Juntos, podem ser lidos como "nós falamos Tupi".</p>
+          <p>Juntos, eles formam um convite: "nós falamos Tupi".</p>
         </div>
       </div>
     </SecaoComponente>
