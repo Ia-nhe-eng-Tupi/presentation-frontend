@@ -5,6 +5,9 @@
   --color-fundo: #f1e4d4;
   --color-texto: #a06c3a;
   --color-detalhe: #6c0300;
+  /* Fora da paleta: usadas somente para indicar acerto e erro nas atividades. */
+  --color-acerto: #2e6b2a;
+  --color-erro: #b3261e;
 
   --font-sans: 'Bricolage Grotesque Variable', ui-sans-serif, system-ui, sans-serif;
 

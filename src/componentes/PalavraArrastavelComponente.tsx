@@ -3,6 +3,8 @@ import { useRef, useState, type PointerEvent } from 'react'
 interface PalavraArrastavelProps {
   texto: string
   selecionada: boolean
+  /** Resultado da tentativa com esta palavra, se ela for a escolhida. */
+  acertou: boolean
   /** Toque, clique ou teclado. */
   aoEscolher: () => void
   /** Fim de um arraste, com a posição do ponteiro na tela. */
@@ -15,6 +17,7 @@ const LIMIAR_ARRASTE = 6
 export function PalavraArrastavelComponente({
   texto,
   selecionada,
+  acertou,
   aoEscolher,
   aoSoltar,
 }: PalavraArrastavelProps) {
@@ -57,6 +60,9 @@ export function PalavraArrastavelComponente({
     aoEscolher()
   }
 
+  const corResultado = acertou ? 'border-acerto bg-acerto' : 'border-erro bg-erro'
+  const cores = selecionada ? `${corResultado} text-fundo` : 'border-detalhe bg-fundo'
+
   return (
     <button
       type="button"
@@ -71,9 +77,9 @@ export function PalavraArrastavelComponente({
           ? { transform: `translate(${deslocamento.x}px, ${deslocamento.y}px)` }
           : undefined
       }
-      className={`border-detalhe relative cursor-grab touch-none rounded-xl border-2 px-5 py-3 text-xl font-bold select-none active:cursor-grabbing ${
-        selecionada ? 'bg-detalhe text-fundo' : 'bg-fundo'
-      } ${deslocamento ? 'z-10 shadow-lg' : ''}`}
+      className={`relative cursor-grab touch-none rounded-xl border-2 px-5 py-3 text-xl font-bold select-none active:cursor-grabbing ${cores} ${
+        deslocamento ? 'z-10 shadow-lg' : 'transition-[translate,transform,background-color] duration-300 ease-out'
+      }`}
     >
       {texto}
     </button>

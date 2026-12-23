@@ -23,26 +23,29 @@ describe('atividade de demonstração', () => {
     }
   })
 
-  it('abre a lista de palavras avisando que estão em validação', () => {
+  it('abre a lista de palavras com curiosidades e sem links de fonte', () => {
     render(<PrimeirasPalavrasComponente />)
     expect(screen.queryByRole('dialog')).toBeNull()
 
     clicar('Praticar')
 
-    expect(screen.getByRole('dialog').textContent).toContain('ainda em validação')
-    expect(screen.getByText('îasy')).toBeTruthy()
+    const janela = screen.getByRole('dialog')
+    expect(janela.textContent).toContain('Leia essas palavras em Tupi')
+    expect(janela.textContent).toContain(palavrasDemonstracao[0]?.curiosidade)
+    expect(screen.queryByRole('link')).toBeNull()
   })
 
-  it('só avança depois que a palavra certa é verificada', () => {
+  it('mostra o resultado assim que a palavra é escolhida e só avança no acerto', () => {
     abrirExercicio()
 
     clicar(termo('casa'))
-    clicar('Verificar')
     expect(screen.getByRole('status').textContent).toContain('Ainda não')
+    expect(screen.getByTestId('lacuna').className).toContain('text-erro')
+    expect(screen.queryByRole('button', { name: 'Próxima frase' })).toBeNull()
 
     clicar(termo('lua'))
-    clicar('Verificar')
     expect(screen.getByRole('status').textContent).toContain('encaixou')
+    expect(screen.getByTestId('lacuna').className).toContain('text-acerto')
 
     clicar('Próxima frase')
     expect(screen.getByText(`Frase 2 de ${frasesLacuna.length}`)).toBeTruthy()
@@ -62,6 +65,7 @@ describe('atividade de demonstração', () => {
     fireEvent.pointerUp(palavra, { clientX: 150, clientY: 120 })
 
     expect(lacuna.textContent).toBe(termo('lua'))
+    expect(screen.getByRole('status').textContent).toContain('encaixou')
   })
 
   it('percorre todas as frases e fecha a janela', () => {
@@ -69,7 +73,6 @@ describe('atividade de demonstração', () => {
 
     frasesLacuna.forEach(({ resposta }, indice) => {
       clicar(termo(resposta))
-      clicar('Verificar')
       clicar(indice === frasesLacuna.length - 1 ? 'Concluir' : 'Próxima frase')
     })
 

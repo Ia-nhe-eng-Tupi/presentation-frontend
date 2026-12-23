@@ -1,38 +1,59 @@
 import type { FraseLacuna, Palavra } from '../interface/Conteudo'
 
 /*
- * Termos em Tupi Antigo pesquisados em fontes públicas, AINDA NÃO VALIDADOS
- * pelos colaboradores do projeto. Ao validar, confira grafia, tradução e origem.
+ * Termos em Tupi Antigo e curiosidades pesquisados em fontes públicas, AINDA NÃO
+ * VALIDADOS pelos colaboradores do projeto. `fonte` não aparece na tela: serve para
+ * a validação de grafia, tradução e curiosidade.
  */
 const WIKCIONARIO = 'https://pt.wiktionary.org/wiki/'
 
 export const palavrasDemonstracao: Palavra[] = [
-  { portugues: 'água', tupi: 'y', fonte: `${WIKCIONARIO}y` },
-  { portugues: 'sol', tupi: 'kûarasy', fonte: `${WIKCIONARIO}kûarasy` },
-  { portugues: 'lua', tupi: 'îasy', fonte: `${WIKCIONARIO}îasy` },
+  {
+    portugues: 'água',
+    tupi: 'y',
+    curiosidade: 'A mesma palavra também significa "rio".',
+    fonte: `${WIKCIONARIO}y`,
+  },
+  {
+    portugues: 'sol',
+    tupi: 'kûarasy',
+    curiosidade: 'Tem ligação com o nome Guaraci.',
+    fonte: 'https://pt.wikipedia.org/wiki/Guaraci',
+  },
+  {
+    portugues: 'lua',
+    tupi: 'îasy',
+    curiosidade: 'O nome Jaci, da Lua, também designa o mês lunar.',
+    fonte: 'https://pt.wikipedia.org/wiki/Jaci',
+  },
   {
     portugues: 'casa',
     tupi: 'oka',
-    origem: 'Está na palavra "carioca".',
-    fonte: `${WIKCIONARIO}oka`,
+    curiosidade: '"Carioca" vem de kariîó + oka: casa do indígena carijó.',
+    fonte: 'https://pt.wikipedia.org/wiki/Carioca',
   },
-  { portugues: 'peixe', tupi: 'pirá', fonte: `${WIKCIONARIO}pirá` },
+  {
+    portugues: 'peixe',
+    tupi: 'pirá',
+    curiosidade: '"Piracema" junta pirá (peixe) e sema (saída): saída de peixe.',
+    fonte: 'https://pt.wikipedia.org/wiki/Piracema',
+  },
   {
     portugues: 'mato',
     tupi: "ka'a",
-    origem: 'Está na palavra "caipira".',
-    fonte: `${WIKCIONARIO}ka'a`,
+    curiosidade: "\"Caipora\" vem de ka'a (mato) + pora (habitante).",
+    fonte: 'https://pt.wikipedia.org/wiki/Caipora',
   },
   {
     portugues: 'pedra',
     tupi: 'itá',
-    origem: 'Itaúna: itá (pedra) + una (preta).',
+    curiosidade: '"Itaúna" junta itá (pedra) e una (preta): pedra preta.',
     fonte: 'https://pt.wikipedia.org/wiki/Itaúna',
   },
   {
     portugues: 'árvore',
     tupi: 'ybyrá',
-    origem: 'Ibirapuera: ybyrá (árvore) + pûer (velho).',
+    curiosidade: '"Ibirapuera" vem de ybyrá (árvore) + pûer (velho).',
     fonte: 'https://pt.wikipedia.org/wiki/Ibirapuera',
   },
 ]

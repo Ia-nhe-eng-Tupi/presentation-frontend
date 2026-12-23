@@ -7,8 +7,7 @@ export interface ParteNome {
 export interface Palavra {
   portugues: string
   tupi: string
-  /** Onde o termo aparece em palavras ou nomes usados hoje, se a fonte registrar. */
-  origem?: string
+  curiosidade: string
   /** Endereço consultado, para a validação dos colaboradores. */
   fonte: string
 }

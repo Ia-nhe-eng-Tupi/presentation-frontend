@@ -11,7 +11,7 @@
 | `public/images/` | Fotos dos colaboradores |
 | `src/main.tsx` | Monta o React na página |
 | `src/App.tsx` | Ordem das seções da página |
-| `src/index.css` | Tailwind, fonte e tokens do tema (`fundo`, `texto`, `detalhe`) |
+| `src/index.css` | Tailwind, fonte e tokens do tema (`fundo`, `texto`, `detalhe`, e `acerto`/`erro`, só para o resultado das atividades) |
 | `src/componentes/` | Componentes da página (ver `COMPONENTS.md`) |
 | `src/conteudo/conteudo.ts` | Textos e listas: partes do nome e colaboradores |
 | `src/conteudo/atividade.ts` | Palavras e frases da atividade de demonstração |
@@ -21,7 +21,7 @@
 ## Como preencher o conteúdo pendente
 Tudo fica em `src/conteudo/conteudo.ts`. Use somente conteúdo validado pelos colaboradores.
 - **Significado do nome:** preencha `significado` em `partesNome`.
-- **Palavras da atividade:** ficam em `src/conteudo/atividade.ts`. São termos em Tupi Antigo pesquisados em fontes públicas e **ainda não validados**; a janela avisa isso. Depois da validação, ajuste os termos e retire o aviso em `ListaPalavrasComponente`.
+- **Palavras da atividade:** ficam em `src/conteudo/atividade.ts`. São termos em Tupi Antigo e curiosidades pesquisados em fontes públicas e **ainda não validados**. A tela não avisa isso; use o campo `fonte` para conferir cada um.
 - **Fotos:** coloque a imagem em `public/images/` e preencha `foto` em `colaboradores` (ex.: `/images/clara.jpg`). A foto é recortada para caber no card; use `enquadramento` para escolher o ponto que fica visível.
 
 Enquanto o campo estiver vazio, a página mostra um marcador `[PENDENTE: ...]` ou uma silhueta.

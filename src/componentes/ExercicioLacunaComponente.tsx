@@ -19,17 +19,20 @@ export function ExercicioLacunaComponente({
 }: ExercicioLacunaProps) {
   const lacuna = useRef<HTMLSpanElement>(null)
   const [escolha, setEscolha] = useState<string | null>(null)
-  const [verificada, setVerificada] = useState(false)
 
   const { antes, depois, resposta, opcoes } = frase
   const palavras = palavrasDemonstracao.filter(({ portugues }) => opcoes.includes(portugues))
-  const correta = verificada && escolha === resposta
+  const correta = escolha === resposta
+  const corLacuna = !escolha
+    ? 'border-detalhe'
+    : correta
+      ? 'border-acerto text-acerto'
+      : 'border-erro text-erro'
   const preenchida = palavras.find(({ portugues }) => portugues === escolha)?.tupi
 
   function escolher(portugues: string) {
     if (correta) return
     setEscolha(portugues)
-    setVerificada(false)
   }
 
   function soltar(portugues: string, x: number, y: number) {
@@ -52,7 +55,7 @@ export function ExercicioLacunaComponente({
         <span
           ref={lacuna}
           data-testid="lacuna"
-          className="border-detalhe inline-block min-w-32 border-b-4 px-2 text-center font-bold"
+          className={`inline-block min-w-32 border-b-4 px-2 text-center font-bold ${corLacuna}`}
         >
           {preenchida ?? <span className="sr-only">lacuna</span>}
         </span>
@@ -67,24 +70,29 @@ export function ExercicioLacunaComponente({
             key={portugues}
             texto={tupi}
             selecionada={escolha === portugues}
+            acertou={correta}
             aoEscolher={() => escolher(portugues)}
             aoSoltar={(x, y) => soltar(portugues, x, y)}
           />
         ))}
       </div>
 
-      <p role="status" className="mt-5 min-h-7 text-lg font-semibold">
-        {verificada && (correta ? 'Isso! A palavra encaixou.' : 'Ainda não. Tente outra palavra.')}
+      <p
+        role="status"
+        className={`mt-5 min-h-7 text-lg font-semibold ${correta ? 'text-acerto' : 'text-erro'}`}
+      >
+        {escolha && (correta ? '✓ Isso! A palavra encaixou.' : '✗ Ainda não. Tente outra palavra.')}
       </p>
 
-      <button
-        type="button"
-        disabled={!escolha}
-        onClick={correta ? aoAvancar : () => setVerificada(true)}
-        className="bg-detalhe text-fundo mt-2 cursor-pointer rounded-full px-8 py-3 font-semibold disabled:cursor-not-allowed disabled:opacity-40"
-      >
-        {correta ? rotuloAvancar : 'Verificar'}
-      </button>
+      {correta && (
+        <button
+          type="button"
+          onClick={aoAvancar}
+          className="bg-detalhe text-fundo mt-2 cursor-pointer rounded-full px-8 py-3 font-semibold"
+        >
+          {rotuloAvancar}
+        </button>
+      )}
     </div>
   )
 }
