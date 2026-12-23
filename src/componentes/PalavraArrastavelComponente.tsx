@@ -60,8 +60,10 @@ export function PalavraArrastavelComponente({
     aoEscolher()
   }
 
-  const corResultado = acertou ? 'border-acerto bg-acerto' : 'border-erro bg-erro'
-  const cores = selecionada ? `${corResultado} text-fundo` : 'border-detalhe bg-fundo'
+  const errada = selecionada && !acertou
+  const cores = errada ? 'border-erro bg-erro text-fundo' : 'border-detalhe bg-fundo'
+  // A palavra certa passa para a lacuna; o lugar dela fica reservado para as outras não se moverem.
+  const encaixada = selecionada && acertou
 
   return (
     <button
@@ -77,7 +79,7 @@ export function PalavraArrastavelComponente({
           ? { transform: `translate(${deslocamento.x}px, ${deslocamento.y}px)` }
           : undefined
       }
-      className={`relative cursor-grab touch-none rounded-xl border-2 px-5 py-3 text-xl font-bold select-none active:cursor-grabbing ${cores} ${
+      className={`relative cursor-grab touch-none rounded-xl border-2 px-5 py-3 text-xl font-bold select-none active:cursor-grabbing ${cores} ${encaixada ? 'invisible' : ''} ${
         deslocamento ? 'z-10 shadow-lg' : 'transition-[translate,transform,background-color] duration-300 ease-out'
       }`}
     >

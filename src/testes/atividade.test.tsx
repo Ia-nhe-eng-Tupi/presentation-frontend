@@ -40,12 +40,14 @@ describe('atividade de demonstração', () => {
 
     clicar(termo('casa'))
     expect(screen.getByRole('status').textContent).toContain('Ainda não')
-    expect(screen.getByTestId('lacuna').className).toContain('text-erro')
+    expect(screen.getByTestId('lacuna').textContent).toBe('lacuna')
+    expect(screen.getByRole('button', { name: termo('casa') }).className).toContain('bg-erro')
     expect(screen.queryByRole('button', { name: 'Próxima frase' })).toBeNull()
 
     clicar(termo('lua'))
     expect(screen.getByRole('status').textContent).toContain('encaixou')
-    expect(screen.getByTestId('lacuna').className).toContain('text-acerto')
+    expect(screen.getByTestId('lacuna').textContent).toBe(termo('lua'))
+    expect(screen.getByRole('button', { name: termo('lua') }).className).toContain('invisible')
 
     clicar('Próxima frase')
     expect(screen.getByText(`Frase 2 de ${frasesLacuna.length}`)).toBeTruthy()

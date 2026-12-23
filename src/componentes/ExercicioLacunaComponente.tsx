@@ -23,11 +23,6 @@ export function ExercicioLacunaComponente({
   const { antes, depois, resposta, opcoes } = frase
   const palavras = palavrasDemonstracao.filter(({ portugues }) => opcoes.includes(portugues))
   const correta = escolha === resposta
-  const corLacuna = !escolha
-    ? 'border-detalhe'
-    : correta
-      ? 'border-acerto text-acerto'
-      : 'border-erro text-erro'
   const preenchida = palavras.find(({ portugues }) => portugues === escolha)?.tupi
 
   function escolher(portugues: string) {
@@ -55,9 +50,15 @@ export function ExercicioLacunaComponente({
         <span
           ref={lacuna}
           data-testid="lacuna"
-          className={`inline-block min-w-32 border-b-4 px-2 text-center font-bold ${corLacuna}`}
+          className={`inline-block text-center ${correta ? '' : 'border-detalhe min-w-32 border-b-4'}`}
         >
-          {preenchida ?? <span className="sr-only">lacuna</span>}
+          {correta ? (
+            <span className="border-acerto bg-acerto text-fundo inline-block rounded-xl border-2 px-5 py-2 align-middle text-xl leading-normal font-bold">
+              {preenchida}
+            </span>
+          ) : (
+            <span className="sr-only">lacuna</span>
+          )}
         </span>
         {depois === '.' ? '' : ' '}
         {depois} <span className="text-lg">({resposta})</span>

@@ -13,7 +13,7 @@
 | `AtividadeModalComponente` | Janela da atividade: lista de palavras, exercícios e encerramento | `aoFechar` |
 | `ListaPalavrasComponente` | Palavras em Tupi com ícone, tradução e, quando houver, curiosidade | `aoAvancar` |
 | `IconePalavraComponente` | Desenho que representa cada palavra da atividade | `palavra`, `className` |
-| `ExercicioLacunaComponente` | Frase com lacuna; mostra acerto (verde) ou erro (vermelho) assim que a palavra é solta | `frase`, `rotuloAvancar`, `aoAvancar` |
+| `ExercicioLacunaComponente` | Frase com lacuna; no acerto, a caixa da palavra (verde) completa a frase; no erro, a lacuna fica vazia e a palavra fica vermelha | `frase`, `rotuloAvancar`, `aoAvancar` |
 | `PalavraArrastavelComponente` | Opção que pode ser arrastada até a lacuna ou tocada | `texto`, `selecionada`, `acertou`, `aoEscolher`, `aoSoltar` |
 | `CartaoColaboradorComponente` | Card horizontal com foto (ou silhueta) de um lado, nome e papel do outro, e efeito no hover | `colaborador` |
 | `MarcadorPendenteComponente` | Indica conteúdo ainda não validado | `descricao` |
