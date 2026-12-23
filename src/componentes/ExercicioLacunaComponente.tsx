@@ -78,18 +78,19 @@ export function ExercicioLacunaComponente({
         ))}
       </div>
 
+      {/* No acerto a caixa verde já mostra o resultado; o texto fica só para leitores de tela. */}
       <p
         role="status"
-        className={`mt-5 min-h-7 text-lg font-semibold ${correta ? 'text-acerto' : 'text-erro'}`}
+        className={correta ? 'sr-only' : 'text-erro mt-5 min-h-7 text-lg font-semibold'}
       >
-        {escolha && (correta ? '✓ Isso! A palavra encaixou.' : '✗ Ainda não. Tente outra palavra.')}
+        {escolha && (correta ? 'A palavra encaixou.' : '✗ Ainda não. Tente outra palavra.')}
       </p>
 
       {correta && (
         <button
           type="button"
           onClick={aoAvancar}
-          className="bg-detalhe text-fundo mt-2 cursor-pointer rounded-full px-8 py-3 font-semibold"
+          className="bg-detalhe text-fundo mt-6 cursor-pointer rounded-full px-8 py-3 font-semibold"
         >
           {rotuloAvancar}
         </button>
