@@ -15,7 +15,7 @@ export function OrigemNomeComponente() {
             <strong className="text-detalhe">Nhe'eng</strong> é o verbo "falar". E{' '}
             <strong className="text-detalhe">Tupi</strong> é a língua que nos reúne.
           </p>
-          <p>Juntos, eles formam um convite: "nós falamos Tupi".</p>
+          <p>Juntos, eles formam um convite: "Nós Falamos Tupi".</p>
         </div>
       </div>
     </SecaoComponente>
