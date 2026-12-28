@@ -24,7 +24,7 @@ describe('App', () => {
     render(<App />)
     const secao = screen.getByRole('region', { name: 'De onde vem o nome' })
 
-    expect(secao.textContent).toContain('nós falamos Tupi')
+    expect(secao.textContent).toContain('Nós Falamos Tupi')
     expect(secao.textContent).not.toContain('PENDENTE')
   })
 
