@@ -7,8 +7,8 @@
 | `vite.config.ts` | Vite (porta 4000), Tailwind e Vitest |
 | `eslint.config.js` | Regras do ESLint |
 | `tsconfig*.json` | TypeScript; usa referências, então a checagem é `npx tsc -b` |
-| `public/icone.svg` | Ícone provisório da aba do navegador |
-| `public/images/` | Fotos dos colaboradores |
+| `public/logo.ico` | Logo como ícone da aba do navegador |
+| `public/images/` | Logo (`logo.png`) e fotos dos colaboradores |
 | `src/main.tsx` | Monta o React na página |
 | `src/App.tsx` | Ordem das seções da página |
 | `src/index.css` | Tailwind, fonte e tokens do tema (`fundo`, `texto`, `detalhe`, e `acerto`/`erro`, só para o resultado das atividades) |
