@@ -7,8 +7,6 @@
 | `vite.config.ts` | Vite (porta 4000), Tailwind e Vitest |
 | `eslint.config.js` | Regras do ESLint |
 | `tsconfig*.json` | TypeScript; usa referências, então a checagem é `npx tsc -b` |
-| `public/icone.svg` | Ícone provisório da aba do navegador |
-| `public/images/` | Fotos dos colaboradores |
 | `public/audios/` | Gravações de pronúncia, em MP3, com nomes sem acento nem apóstrofo (ex.: `kaa.mp3` para ka'a) |
 | `public/logo.ico` | Logo como ícone da aba do navegador |
 | `public/images/` | Logo (`logo.png`) e fotos dos colaboradores |
