@@ -17,6 +17,6 @@
 | `ExercicioLacunaComponente` | Frase com lacuna; no acerto, a caixa da palavra (verde) completa a frase; no erro, a lacuna fica vazia e a palavra fica vermelha | `frase`, `rotuloAvancar`, `aoAvancar` |
 | `PalavraArrastavelComponente` | Opção que pode ser arrastada até a lacuna ou tocada | `texto`, `selecionada`, `acertou`, `aoEscolher`, `aoSoltar` |
 | `CartaoColaboradorComponente` | Card horizontal com foto (ou silhueta) de um lado, nome e papel do outro, e efeito no hover | `colaborador` |
-| `MarcaComponente` | Símbolo provisório, no lugar da logo | `className` |
+| `MarcaComponente` | Logo do projeto, usada no cabeçalho e no rodapé | `className` |
 | `TrilhaModulosComponente` | Ilustração de um caminho de módulos, começando por saudações | `className` |
 | `OndasVozComponente` | Ilustração do hero | `className` |

@@ -42,10 +42,10 @@ export const palavrasDemonstracao: Palavra[] = [
     fonte: 'https://pt.wikipedia.org/wiki/Piracema',
   },
   {
-    portugues: 'mato',
+    portugues: 'mata',
     tupi: "ka'a",
     audio: '/audios/kaa.mp3',
-    curiosidade: "\"Caipora\" vem de ka'a (mato) + pora (habitante).",
+    curiosidade: "\"Caipora\" vem de ka'a (mata) + pora (habitante).",
     fonte: 'https://pt.wikipedia.org/wiki/Caipora',
   },
   {
@@ -81,7 +81,7 @@ export const frasesLacuna: FraseLacuna[] = [
     antes: 'O',
     depois: 'nasceu e o dia ficou claro.',
     resposta: 'sol',
-    opcoes: ['sol', 'mato', 'água', 'casa'],
+    opcoes: ['sol', 'mata', 'água', 'casa'],
   },
   {
     antes: 'O pescador pegou um',
@@ -93,6 +93,6 @@ export const frasesLacuna: FraseLacuna[] = [
     antes: 'Depois da aula, volto para',
     depois: '.',
     resposta: 'casa',
-    opcoes: ['mato', 'casa', 'sol', 'peixe'],
+    opcoes: ['mata', 'casa', 'sol', 'peixe'],
   },
 ]
