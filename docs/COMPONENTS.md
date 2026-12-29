@@ -4,7 +4,7 @@
 |---|---|---|
 | `CabecalhoComponente` | Símbolo e nome do projeto | — |
 | `HeroComponente` | Abertura, com o nome em destaque e botão para a seção do projeto | — |
-| `OrigemNomeComponente` | Nome do projeto e a explicação dos três termos que o formam | — |
+| `OrigemNomeComponente` | Nome do projeto, com botão de pronúncia do nome completo, e a explicação dos três termos que o formam, cada um com o seu botão de pronúncia | — |
 | `IdeiaProjetoComponente` | Texto sobre a ideia do projeto, com a trilha de módulos ao lado | — |
 | `PrimeirasPalavrasComponente` | Convite para a atividade de demonstração, com o botão "Praticar" | — |
 | `ColaboradoresComponente` | Lista de cards dos colaboradores | — |
