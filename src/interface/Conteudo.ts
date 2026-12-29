@@ -1,6 +1,8 @@
 export interface Palavra {
   portugues: string
   tupi: string
+  /** Caminho da gravação em `public/audios/`. Sem ela, o botão de pronúncia não aparece. */
+  audio?: string
   /** Ligação com palavras ou nomes do dia a dia; ausente quando não há uma boa. */
   curiosidade?: string
   /** Endereço consultado, para a validação dos colaboradores. */

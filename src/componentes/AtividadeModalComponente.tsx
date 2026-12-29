@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { pararAudio } from '../audio/reprodutorAudio'
 import { frasesLacuna } from '../conteudo/atividade'
 import { ExercicioLacunaComponente } from './ExercicioLacunaComponente'
 import { ListaPalavrasComponente } from './ListaPalavrasComponente'
@@ -26,7 +27,10 @@ export function AtividadeModalComponente({ aoFechar }: AtividadeModalProps) {
   return (
     <dialog
       ref={janela}
-      onClose={aoFechar}
+      onClose={() => {
+        pararAudio()
+        aoFechar()
+      }}
       aria-labelledby="atividade-titulo"
       className="bg-fundo text-detalhe backdrop:bg-detalhe/60 m-auto max-h-[90svh] w-[min(42rem,calc(100%-1.5rem))] overflow-y-auto rounded-3xl p-5 sm:p-8"
     >
