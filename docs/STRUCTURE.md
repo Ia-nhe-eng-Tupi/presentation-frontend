@@ -14,6 +14,7 @@
 | `src/App.tsx` | Ordem das seções da página |
 | `src/index.css` | Tailwind, fonte e tokens do tema (`fundo`, `texto`, `detalhe`, e `acerto`/`erro`, só para o resultado das atividades) |
 | `src/componentes/` | Componentes da página (ver `COMPONENTS.md`) |
+| `src/audio/reprodutorAudio.ts` | Reprodutor único de áudio: garante um áudio por vez e informa qual está tocando |
 | `src/conteudo/conteudo.ts` | Textos e listas: nome do projeto e colaboradores |
 | `src/conteudo/atividade.ts` | Palavras e frases da atividade de demonstração |
 | `src/interface/Conteudo.ts` | Tipos do conteúdo |
