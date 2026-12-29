@@ -13,6 +13,18 @@
 
   --text-nome: clamp(2.75rem, 11.5vw, 8.5rem);
   --text-secao: clamp(2.25rem, 5vw, 3.75rem);
+
+  /* Ondas do ícone de áudio acendendo em sequência enquanto o áudio toca. */
+  --animate-onda: onda 1.4s ease-in-out infinite;
+  @keyframes onda {
+    0%,
+    100% {
+      opacity: 0.5;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
 }
 
 @layer base {
